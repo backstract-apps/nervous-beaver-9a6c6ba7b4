@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nervous-beaver-9a6c6ba7b4-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: nervous-beaver-9a6c6ba7b4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
